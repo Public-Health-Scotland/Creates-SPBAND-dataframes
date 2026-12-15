@@ -623,11 +623,19 @@ babies_born_by_quarter_of_delivery <-
   arrange(quarter_of_delivery)
 
 # test charts as per SPBAND ----
-
 server_folder <- "https://raw.githubusercontent.com/Public-Health-Scotland/SPBAND/refs/heads/new_neonatal_measures/"
 
-source(paste0(server_folder,
-                "functions.R"), local = FALSE)
+#source(paste0(server_folder, "functions.R"), local = FALSE)
+## Workaround for intermittent GitHub connection errors (15/12/2026).
+# Direct sourcing of functions.R was timing out or returning HTTP errors.
+# Downloading with libcurl and sourcing locally resolves the issue.
+temp_file <- tempfile(fileext = ".R")
+download.file(
+  paste0(server_folder, "functions.R"),
+  temp_file,
+  method = "libcurl")
+source(temp_file, local = FALSE)
+
 
 # a) data ----
 
