@@ -1,15 +1,13 @@
 ####
-# Stillbirths and infant deaths for the 
-# Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
-# Sourced from pre-release data provided by NRS - do not make available until after 
-# NRS publication
-# Bev Dodds
-# 12 July 2023
-# Last update by Bev Dodds
-# Latest update description: initialised code
+# Stillbirths and infant deaths for Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# Sourced from pre-release data provided by NRS - do not make available until after NRS publication
+# Created by: Bev Dodds 
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest (within last year) update description: 
 # Type of script - preparation, visualisation, data extraction for dashboards
 # Written/run on R Studio Server
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads in NRS Excel spreadsheet with pre-release stillbirth and infant death data and
 # produces tables and charts - Scotland only, Jan-Mar 2016 - latest quarter
 # Note that 2020 quarterly data is not available so the annual figure is used

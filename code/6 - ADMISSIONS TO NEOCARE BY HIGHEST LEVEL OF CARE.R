@@ -1,16 +1,15 @@
 ###
 # Late pre-term and term/post-term admissions to a specialist neonatal unit by highest level of care 
-# Want to reduce the avoidable separation of mother and baby
 # Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# Want to reduce the avoidable separation of mother and baby
 # Sourced from the Maternity Team's SMR02 data file and the NeoCareIn+ datamart
-# Bev Dodds
-# 10 October 2024
-# Last updated by Bev Dodds
-# Last updated 18 February 2026
-# Latest update description: revised code to use real NeoCare data
+# Created by: Bev Dodds 
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest update description: Bev revised code to use real NeoCare data
 # Type of script - preparation, visualisation, data extraction for dashboards
 # Written/run on Posit Workbench
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads in SMR02 live births for the denominator and NeoCareIn+ data for the numerator
 # Approximate run time - <5 minutes
 ###

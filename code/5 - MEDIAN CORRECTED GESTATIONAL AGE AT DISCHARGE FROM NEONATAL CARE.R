@@ -2,14 +2,13 @@
 # Median corrected gestational age at discharge from specialist neonatal care 
 # Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
 # Sourced from NeoCareIn+ data views on the matneo data platform
-# Bev Dodds
-# 20 November 2024
-# Last updated by Bev Dodds
-# Last updated 14 November 2025
-# Latest update description: updated code with real working code
+# Created by: Bev Dodds 
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest (within last year) update description: 15/12/2026 SW updated lines 627-636 as workaround for intermittent GitHub connection errors
 # Type of script - preparation, visualisation, data extraction for dashboards
 # Written/run on Posit Workbench
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads in NeoCareIn+ episodes and uses gestation at birth and LOS to calculate gestational age at discharge from the first spell of specialist neonatal care
 # Approximate run time - <5 minutes
 ###
