@@ -1,17 +1,13 @@
 ####
-# Administrative code to produce the data files for the 
-# Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
-# Bev Dodds
-# 12 July 2023
-# Last update: 27 January 2026
-# Last update by: Bev Dodds
-# Latest update description: updated NeoCare measure "Admissions to NeoCare by highest level of care" 
-# to use real data; created some functions for common NeoCare analysis
+# Administrative code to produce data files for Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# Created by: Bev Dodds, 12 July 2023
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest (within last year) update description: 
 # Type of script - preparation
 # Written/run on Posit Workbench
-# Version of R - 4.4.2
-# Initialises packages to be used, date parameters and file locations
-# Will be called in relevant data creation code
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
+# Initialises packages to be used, date parameters and file locations to be called in relevant data creation code
 # # Approximate run time - <1 minute
 ####
 
@@ -39,13 +35,13 @@ source(here("code", "functions.R"))
 
 # set refresh date (based on when this code is run rather than when the files were created)
 
-refresh_date <- as.Date("2026-09-15") # change this each time the data is updated
+refresh_date <- as.Date("2026-12-16") # change this each time the data is updated
 
 # set cut-off date - what month are we happy to publish to?
 
-cut_off_date <- ymd("2026-06-01") # ToPs published by month, use beginning of latest month for ToPs, usually increments by 3 months 
-cut_off_date_ABC <- ymd("2026-08-01") # ABC published by month, use beginning of most complete month for ABC (ABC more timely than SMR02)
-cut_off_date_Qtrly <- ymd("2026-04-01") # SMR02 published by qtr, use beginning of most complete qtr e.g. Jan-Mar, usually increments by 1 qtr
+cut_off_date <- ymd("2026-09-01") # ToPs published by month, use beginning of latest month for ToPs, usually increments by 3 months 
+cut_off_date_ABC <- ymd("2026-11-01") # ABC published by month, use beginning of most complete month for ABC (ABC more timely than SMR02)
+cut_off_date_Qtrly <- ymd("2026-07-01") # SMR02 published by qtr, use beginning of most complete qtr e.g. Jan-Mar, usually increments by 1 qtr
 
 # create a vector with "complete" years (for multi-indicator overview)
 # update as necessary (usually in the April and October refreshes)
@@ -78,7 +74,7 @@ file.exists(terminations_filename)
 
 # update file name that contains NRS quarterly data (published)
 
-NRS_filename <- "../basefiles/NRS/Births deaths and other vital events - 2026 Q2 - Table Q1.xlsx"
+NRS_filename <- "../basefiles/NRS/Births deaths and other vital events - 2026 Q3 - Table Q1.xlsx"
 
 file.exists(NRS_filename)
 

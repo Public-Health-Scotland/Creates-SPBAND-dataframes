@@ -1,15 +1,13 @@
 ####
-# Pulls together all the download data for the  
-# Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# Pulls together all the download data for Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
 # and reformats it using pre-built Excel templates 
-# Kit Lawrence
-# 24 January 2024
-# Last update by Bev Dodds
-# Last update date: 30 October 2024
-# Latest update description: added admissions to neocare measure into downloads
+# Created by: Kit Lawrence, 24 January 2024
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest update description: Bev added admissions to neocare measure into downloads
 # Type of script - preparation and data extraction for dashboards
 # Written/run on R Studio Server
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads pre-created download data from 2, 3, 4 and 5
 # produces Excel spreadsheets in accessible format
 # Approximate run time - <5 minutes

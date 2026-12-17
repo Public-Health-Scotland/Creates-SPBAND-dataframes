@@ -1,14 +1,13 @@
 ###
-# Location of extremely pre-term births, 22-26 weeks inclusive for the
-# Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# Location of extremely pre-term births, 22-26 weeks inclusive for Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
 # Sourced from SMRA SMR02
-# Bev Dodds
-# 13 November 2024
-# Last update by Bev Dodds
-# Latest update description: removed admission reason = 26 (transfer after delivery in another hospital)
+# Created by: Bev Dodds 
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest (within last year) update description: 
 # Type of script - preparation, visualisation, data extraction for dashboards
 # Written/run on Posit Workbench
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads in SMRA SMR02_PI live births and produces a variety of tables/charts 
 # Approximate run time - <5 minutes
 ###

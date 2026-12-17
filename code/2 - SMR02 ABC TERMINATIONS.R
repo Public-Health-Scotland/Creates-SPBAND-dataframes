@@ -1,15 +1,15 @@
 ####
-# SMR02 measures for the Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
+# SMR02 measures for Scottish Pregnancy, Births and Neonatal Data dashboard (SPBAND)
 # Inductions, Type of birth, Gestation at birth, Apgar5 scores and Perineal tears, 
 # Pregnancies booked, Average gestation at booking, Terminations, Average gestation at termination
 # Sourced from the Maternity Team's SMR02 data file, the ABC base file and the Terminations data file
-# Bev Dodds
-# Last update: 15 July 2025
-# Last update by: Bev Dodds
-# Latest update description: Updated quarterly measures to show post-pandemic median (Jul-Sep 22 to Apr-Jun 25)
+# Created by: Bev Dodds
+# Last run: 16 December 2026
+# Last ran by: Celina, Kirsten & Stuart
+# Latest (within last year) update description: 
 # Type of script - preparation, visualisation, data extraction for dashboards
 # Written/run on R Studio Server
-# Version of R - 4.4.2
+# Version of R - 4.6.1 (updated from 4.4.2 on 15/12/2026)
 # Reads in SMR02 singleton live births and produces a variety of tables/charts 
 # Approximate run time - 5 minutes
 ####
